@@ -1,0 +1,32 @@
+{
+  "name": "transup-server",
+  "version": "1.0.0",
+  "description": "TransUP — Smart Waste Collection, Transportation, Segregation & Recycling Management Platform (API)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed/seed.js"
+  },
+  "keywords": [
+    "smart-city",
+    "waste-management",
+    "mern",
+    "express",
+    "mongodb"
+  ],
+  "author": "TransUP",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
